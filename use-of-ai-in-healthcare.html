@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI in Healthcare</title>
+
+    <style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        h2 {
+            font-size: 32px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+            .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color: navy;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 200px;
+            background-color: white;
+            border: 2px solid gold;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-align: left;
+        }
+
+        .dropdown-content a {
+            display: block;
+            color: navy;
+            padding: 10px 15px;
+        }
+
+        .dropdown-content a:hover {
+            background-color: navy;
+            color: gold;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 25px auto;
+            padding: 20px;
+        }
+
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 18px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #00000015;
+        }
+        .section p{
+            color: blue;
+        }
+
+        footer {
+            background-color: navy;
+            margin-top: 40px;
+            padding: 35px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+<header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+    </nav>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Introduction</h2>
+        <p>
+            Artificial Intelligence (AI) is changing the healthcare
+            industry by helping doctors, nurses, and medical researchers
+            provide better and faster healthcare services. AI uses
+            computers and advanced algorithms to analyze medical data
+            and support medical decisions.
+        </p>
+    </div>
+    
+    <div class="section">
+        <h2>1. Disease Diagnosis</h2>
+        <p>
+            AI can analyze X-rays, MRI scans, and CT scans to help
+            identify diseases such as cancer, pneumonia, and heart
+            conditions at an early stage.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>2. Robotic Surgery</h2>
+        <p>
+            AI-assisted robotic systems help surgeons perform complex
+            operations with precision. They can improve surgical
+            control and support minimally invasive procedures.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>3. Drug Discovery</h2>
+        <p>
+            AI helps researchers discover and develop new medicines
+            by analyzing large amounts of scientific data and
+            predicting how different drugs may work.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>4. Virtual Health Assistants</h2>
+        <p>
+            AI-powered chatbots and virtual assistants can answer
+            basic health questions, remind patients to take medicines,
+            and help schedule medical appointments.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>5. Patient Monitoring</h2>
+        <p>
+            Smart devices and AI systems can monitor heart rate,
+            blood pressure, and blood sugar levels. They can alert
+            healthcare professionals when unusual readings occur.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Conclusion</h2>
+        <p>
+            Artificial Intelligence has great potential to improve
+            healthcare services. It supports doctors in diagnosis,
+            treatment, research, and patient care. However, AI should
+            be used responsibly, with human medical supervision,
+            patient privacy, and safety as priorities.
+        </p>
+    </div>
+
+</div>
+
+<footer id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI DAILY RISE. All rights reserved.</p>
+        </div>
+
+</body>
+</html>
+

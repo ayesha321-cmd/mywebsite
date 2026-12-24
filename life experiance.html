@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Daily Rise | Better Thoughts, Brighter Days</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 38px);
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+.site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }
+
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+           
+        .hero-section {
+            padding: 65px 20px;
+            background: linear-gradient(135deg, navy, #101b50);
+        }
+
+        .life-hero {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .life-hero p {
+            max-width: 750px;
+            margin: 0 auto 18px;
+        }
+
+        .section-heading {
+            margin: 20px 0 30px;
+        }
+
+        .story-section,
+        .feature-section {
+            padding: 50px 7%;
+        }
+
+        .story-section > h2,
+        .feature-section > h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+
+        .story-grid,
+        .feature-grid {
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .story-card,
+        .feature-card {
+            flex: 1 1 280px;
+            max-width: 350px;
+            border: 2px solid gold;
+            border-radius: 15px;
+            overflow: hidden;
+            background-color: #071344;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .story-card:hover,
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.25);
+        }
+
+        .story-image {
+            width: 100%;
+            height: 210px;
+            overflow: hidden;
+        }
+
+        .story-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .story-content,
+        .feature-content {
+            padding: 25px 20px;
+        }
+
+        .story-content h2,
+        .feature-content h2 {
+            font-size: 23px;
+        }
+
+        .card-button {
+            display: inline-block;
+            background-color: gold;
+            color: navy;
+            border: 2px solid gold;
+            padding: 10px 22px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 15px;
+            margin-top: 8px;
+            transition: 0.3s;
+        }
+
+        .card-button:hover,
+        .card-button:focus {
+            background-color: white;
+            border-color: white;
+            color: navy;
+        }
+
+        .quotes-section {
+            padding: 55px 20px;
+            background-color: #071344;
+            border-top: 2px solid gold;
+            border-bottom: 2px solid gold;
+        }
+
+        .quote {
+            max-width: 750px;
+            margin: auto;
+            font-size: 23px;
+            font-style: italic;
+            color: white;
+        }
+
+        .about-section {
+            max-width: 850px;
+            margin: auto;
+            padding: 55px 25px;
+            background-image: url("pexels-earth-photart-2149767641-35431582.jpg"); 
+            
+        }
+
+        footer {
+            background-color: #071344;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+        
+            .footer-container {
+                text-align: center;
+            }
+        
+    </style>
+</head>
+
+<body>
+    <header class="site-header" id="home">
+        <h1>
+            <img
+                src="logo2.jfif"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="index.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="life-experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="succees-stories.html">Success Stories</a>
+                <a href="C:\Users\MK\Desktop\AI DAILY RISE\lessons-from-failure.html">Lessons from Failure</a>
+                <a href="personal-growth.html">Personal Growth</a>
+                <a href="real-life-experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="daily-quotes.html">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="succes-quotes.html">Success Quotes</a>
+                <a href="self-love-quotes.html">Self Love Quotes</a>
+                <a href="C:\Users\MK\Desktop\AI DAILY RISE\possitive-thinking.html">Positive Thinking</a>
+                <a href="quotes-about-life.html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="daily-tips.html">DAILY TIPS</a></li>
+
+        <li><a href="about.html">ABOUT US</a></li>
+
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+
+
+    
+    <section class="hero-section">
+        <div class="life-hero">
+            <h2>Real Stories, Deeper Lessons.</h2>
+
+            <p>
+                Life is not just about what happens to us,
+                but what we learn from it.
+            </p>
+
+            <p>
+                Explore real-life experiences, meaningful thoughts,
+                and valuable lessons that can help you grow,
+                stay positive, and live a better life.
+            </p>
+
+            <a href="real-life-experiance.html" class="card-button">
+                Explore Stories
+            </a>
+        </div>
+    </section>
+
+    <h2 class="section-heading">Learn, Grow, Rise.</h2>
+
+    
+    <section class="story-section" id="life-experiences">
+        <h2>Life Experiences</h2>
+
+        <div class="story-grid">
+
+            <article class="story-card">
+                <div class="story-image">
+                    <img
+                        src="C:\Users\MK\Desktop\AI DAILY RISE\13.jpg"
+                        alt="Personal growth and self-development"
+                        
+                    >
+                </div>
+
+                <div class="story-content">
+                    <h2>Personal Growth</h2>
+                    <p>
+                        Learn from life's experiences and become
+                        a stronger, wiser version of yourself.
+                    </p>
+                    <a href="personal-growth.html" class="card-button">Read More</a>
+                </div>
+            </article>
+
+            <article class="story-card">
+                <div class="story-image">
+                    <img
+                        src="C:\Users\MK\Desktop\AI DAILY RISE\7.jpg"
+                        alt="Career development and study"
+                        >
+                </div>
+
+                <div class="story-content">
+                    <h2>Career and Study</h2>
+                    <p>
+                        Trust your abilities and never stop working
+                        towards your goals.
+                    </p>
+                    <a href="self care and carrer.htmlt" class="card-button">Read More</a>
+                </div>
+            </article>
+
+            <article class="story-card">
+                <div class="story-image">
+                    <img
+                        src="pexels-zvolskiy-2062433.jpg"
+                        alt="Relationships and personal connections"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="story-content">
+                    <h2>Never Give Up</h2>
+                    <p>
+                        Every challenge teaches us something valuable.
+                        Keep believing in yourself and move forward.
+                    </p>
+                    <a href="never-give-up.html" class="card-button">Read More</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    
+    <section class="feature-section">
+        <h2>Discover More</h2>
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+                <div class="feature-content">
+                    <div class="feature-icon" aria-hidden="true">☀️</div>
+                    <h2>Daily Life</h2>
+                    <p>
+                        Discover simple lessons from everyday moments
+                        and find beauty in ordinary life.
+                    </p>
+                    <a href="daily-quotes.html" class="card-button">
+                        Explore More
+                    </a>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-content">
+                    <div class="feature-icon" aria-hidden="true">🔷</div>
+                    <h2>Motivation</h2>
+                    <p>
+                        Find positive thoughts and inspiring reminders
+                        to keep moving towards your goals.
+                    </p>
+                    <a href="daily-motivation.html" class="card-button">
+                        Explore More
+                    </a>
+                </div>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-content">
+                    <div class="feature-icon" aria-hidden="true">❤</div>
+                    <h2>Self-Care</h2>
+                    <p>
+                        Make time for yourself, protect your peace,
+                        and build healthier daily habits.
+                    </p>
+                    <a href="self-care-and-carrer.html" class="card-button">
+                        Explore More
+                    </a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    
+    <section class="quotes-section" id="daily-quotes">
+        <h2>Daily Inspiration</h2>
+
+        <p class="quote">
+            "Small steps every day lead to big changes over time."
+        </p>
+
+        <p>Believe in yourself. Keep learning. Never stop growing.</p>
+    </section>
+
+    
+    <section class="about-section" id="about">
+        <h2>About AI Daily Rise</h2>
+
+        <p>
+            AI Daily Rise is a place for positive thoughts,
+            personal growth, life lessons, motivation, and
+            self-improvement.
+        </p>
+
+        <p>
+            Our goal is to inspire people to learn from life,
+            develop a positive mindset, and make every day count.
+        </p>
+    </section>
+
+    
+    <footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="life-experiance.html">Life Experiences</a>
+                <a href="daily-quotes.html">Daily Quotes</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AI Daily Rise | Better Thoughts, Brighter Days</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 50%;
+            vertical-align: middle;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        .navbar {
+            background-color: navy;
+            border-top: 2px solid gold;
+            border-bottom: 2px solid gold;
+            padding: 10px;
+            border: 2px solid gold;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            background-color: gold;
+            color: navy;
+        }
+
+       .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           } 
+        .tips-hero{
+            background-color: blue;
+            background-image:url("C:/Users/MK/Downloads/5.jpg");
+            background-position: center;
+            min-height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .tips-hero-content{
+            max-width: 650px;
+        }
+
+        .tips-hero h1{
+            color: gold;
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .tips-hero p{
+                    color: white;
+                    font-size: 18px;
+                    line-height: 1.7;
+                    margin-bottom: 25px;
+        }
+
+        .tips-button{display: inline-block;
+                 background-color: navy;
+                 color: white;
+                 padding: 12px 28px;
+                 text-decoration: none;
+                 border-radius: 5px;
+                 font-weight: bold;
+        }
+        
+        .tips-button :hover{
+            background-color: white;
+            color: gold;
+        }
+          
+        .daily-tips{
+            padding: 60px 7%;
+            text-align: center;
+            background-color:white;
+        }
+
+        .daily-tips h2{
+            color: gold;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .tips-intro{
+                   color:blue;
+                   font-size: 16px;
+                   margin-bottom: 35px;
+        }
+
+        .tips-container{
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 22px;
+        }
+
+        .tip-card{
+            display:inline-block;
+            background-color:blue;
+            width: 260px;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px(gold);}
+            
+            .tip-card :hover{
+                transform: translateY(-7px);
+            }
+
+            .tip-icon{
+                font-size: 38px;
+                margin-bottom: 15px;
+            }
+
+            .tips-card h3{
+                color: gold;
+                font-size: 19px;
+                margin-bottom: 12px;
+            }
+            
+            .tip-card p{
+                color: white;
+                font-size: 14px;
+                line-height: 1.9;
+            }
+
+             .more-tips{
+                padding: 60px 7%;
+                text-align: center;
+                background-color: navy;
+             }
+             .more-tips h2{
+                       color:gold;
+                       font-size: 32px;
+                       margin-bottom: 12px;
+             }
+
+            
+             
+             .more-tip-card{
+                display: inline-block;
+                max-width: 320px;
+                background-color:white;
+                border-radius: 10px;
+                transition: transform 0.3s;
+                box-shadow: 0.3s;
+             }
+
+             .more-tip-card:hover{
+                transform: translateY(-6px);
+                box-shadow: 0 8px 20px(gold);
+             }
+
+              .more-tip-card p{
+                color:blue;
+                font-size: 15px;
+                line-height: 1.7;}
+
+
+
+
+                .tips-inspiration {
+    display: flex;
+    flex-direction: column;
+    min-height: 350px;
+    padding: 60px 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background-image: url("C:/Users/MK/Downloads/pexels-elias-tigiser-411757-4513492.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.tips-inspiration h2 {
+    color: gold;
+    font-size: 32px;
+}
+
+.tips-inspiration p {
+    color: white;
+    font-size: 18px;
+}
+
+.tips-inspiration a {
+    display: inline-block;
+    background-color: navy;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+         .footer {
+            background-color: #071344;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        </style>
+</head>
+<body>
+      <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+
+
+           <nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+        
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\lessons from failure.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html"">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+</header>
+         
+    <section class="tips-hero">
+     <div clas="tips-hero-content">
+        <h1>Small tips,big changes</h1>
+        <p>
+            Simple daily habits to improve your life,one step at a time.</p>
+            <a href="daily tips.html" class="tips-button">EXPLORE TIPS</a>   
+     </div>
+    </section>
+
+
+    <section class="daily-tips">
+        <h2>Daily tips for a better life.</h2>
+        <p class="tips-intro">
+            Small possitive changes can make a big diffrence.</p>
+
+
+        <div class="tip-card">
+         <div class="tip-icon">🌅</div>
+         <h3>Start your day Early.</h3>
+         <p>
+            Begin your morning with a possitive mindset and plan your daily goals.</p>
+        </div>
+        
+        <div class="tip-card">
+        <div class="tips icon">📚</div>
+        <h3>Keep Learning.</h3>
+        <p>
+            Learn Something new every day to improve your knowledge & skills.</p>
+        </div>
+
+        <div class="tip-card">
+        <div class="tip-icon">⏰</div>
+        <h3>Manage your time.</h3>
+        <p>
+            Organize your tasks and focus on what matters most.</p>
+        </div>
+
+        <div class="tip-card">
+       <div class="tip-icon">💪</div>
+       <h3>Beleive in your self.</h3>
+       <p>
+           Trust your abilities and take small steps towards your goals.
+       </p>
+        </div>
+    </section>
+
+    <section class="more-tips">
+     <h2>More way to grow.</h2>
+     <p class="more-tips-intro">
+        Build better habits and become a better version of yourself.</p>
+     
+        <div class="more-tips-container">
+       <div class="more-tip-card">
+        <div class="more-tip-icon">☀️</div>
+        <h3>Build Confidence</h3>
+        <p>Trust yourself,recocgnize your strenths, and never be afraid to try.</p>
+       </div>
+
+             <div class="more-tip-card">
+        <div class="more-tip-icon">😊</div>
+        <h3>Stay possitive.</h3>
+        <p>Focus on solutions instead of problems and appreciate small joys.</p>
+       </div>
+
+       <div class="more-tip-card">
+        <div class="more-tip-icon">❤</div>
+        <h3>Set clear goals.</h3>
+        <p>Decide what you want to acheive and take one step every day.</p>
+       </div>
+    </div>
+    </section>
+
+    
+      <section class="tips-inspiration">
+
+    <h2>Every day is a new beginning.</h2>
+
+    <p>
+        You don't have to be perfect.
+        You just have to keep moving forward.
+        <br>
+        Small steps every day lead to big changes.
+    </p>
+
+    <a href="">GET INSPIRED</a>
+
+</section>
+
+
+<footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>    
+</body>
+</html>

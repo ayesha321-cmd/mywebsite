@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAILY QUOTES</title>
+<style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }
+        .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+        
+
+        .quote-welcome{
+            background-color: navy;
+            text-align: center;
+            padding: 35px 10%;
+            background-image: url("C:/Users/MK/Desktop/AI DAILY RISE/1095500678133021281.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: none;
+            padding: 50px 10px;
+            border-bottom: 3px solid(gold);
+        }
+        .quote-wlecome h2{color: gold;
+                        font-size: 28px;
+                        margin-top: 15px;}
+            
+        .quote-welcome p{
+            color: white;
+            font-family: 16px;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .quote-cards{
+        display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 60px 8%;
+            background-color: #071344;
+            border: 2px solid gold;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .quote-card{
+            background-color:navy;
+            width: 260px;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid(gold);
+            box-shadow: 0 5px 15px(gold);
+
+
+
+        }
+        .quote-icon{
+                   font-size: 38px;
+                   color: gold;
+                   margin-bottom: 15px;
+        }
+
+        .quote-card h2{
+            color:gold;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+       
+        .quote-card p{
+                color: white;
+                font-size: 16px;
+                line-height: 1.7;
+                margin-bottom: 25px;
+
+        }
+
+        .quote-card button{
+            background-color: white;
+            color: gold;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .quote-card button:hover{
+             background-color: white;
+            border-color: white;
+            color: navy;
+        }
+
+         .daily-inspiration{
+                    background-color: white;
+                    color: navy;
+                    text-align: center;
+                    padding: 65px 10%;
+                    background-image: url("pexels12.jpg");
+         }
+
+         .daily-inspiration h2{
+                       color: gold;
+                       font-size: 30px;
+                       margin-bottom: 20px;
+         }
+
+         .daily-inspiration p{
+                          max-width: 750px;
+                          margin: 0 auto 25px;
+                          font-size: 17px;
+                          line-height: 1.9;
+
+         }
+
+         .daily-inspiration h3{
+                             color: gold;
+                             font-size: 22px;
+                             letter-spacing: 1px;
+         }
+           
+         .footer {
+            background-color: #071344;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Desktop\AI DAILY RISE\logo2.jfif"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="index.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="life-experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="succees-stories.html">Success Stories</a>
+                <a href="life-experiance.html">Lessons from Failure</a>
+                <a href="personal-growth.html">Personal Growth</a>
+                <a href="real-life-experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="daily-quotes.html">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="succes-quotes.html">Success Quotes</a>
+                <a href="self-love-quotes.html">Self Love Quotes</a>
+                <a href="possitive-thinking.html">Positive Thinking</a>
+                <a href="quotes-about-life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="daily-tips.html">DAILY TIPS</a></li>
+
+        <li><a href="about.html">ABOUT US</a></li>
+
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+
+    <section class="quote-hero">
+     <h1>DAILY QUOTES</h1>
+     <p>Find Inspiration in every word,let possitive Thoughts guide your day and help you become yor best self.</p></section>
+
+
+     <section class="quote-welcome">
+     <h2>WLCOMW TO  DAILY QUOTES.</h2>
+     <P>WELCOME to a place where words inspires, hope grows and every day brings a fresh start.Discover meaningful quotes that encourage you to beleive<br>
+    in your self.stay patient and keep learning.</P>
+    </section>
+    <section class="quote-cards">
+    <div class="quote-card">
+        <div class="quote-icon">🔷</div>
+        <h2>Beleive in your self </h2>
+        <p>"Bleive you can and you are halfway their"</p>
+        <button>READ MORE</button>
+        </div>
+
+
+        <div class="quote-card">
+        <div class="quote-icon">❤</div>
+        <h2>BE PATIENT.</h2>
+        <p>Truust your journey.</p>
+        <button>READ MORE</button>
+        </div>
+           
+        <div class="quote-card">
+        <div class="quote-icon">💥</div>
+        <h2>KEEP LEARNING.</h2>
+        <p>Everyday is a new chance to learn and grow.</p>
+        <button>READ MORE</button>
+        </div>
+    </section>
+    
+<section class="daily-inspiration">
+<h2>A litle inspiration of today.</h2>
+<p>Every new day brings a new oppurtunity to grow,learn and become a better version of yourself.Stay possitive,trust your journey and never give up on your dreams .</p>
+<h3>"Keep going,Keep growing."</h3>
+</section>
+
+
+
+<footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="life-experiance.html">Life Experiences</a>
+                <a href="daily-quotes.html">Daily Quotes</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

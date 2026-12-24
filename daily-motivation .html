@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI DAILY RISE | Daily Motivation</title>
+
+<style>
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 38px);
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 50%;
+            vertical-align: middle;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }
+
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+.hero {
+    text-align: center;
+    padding: 100px 20px 70px;
+    background-image: url("C:/Users/MK/Downloads/393220611235543021.jfif");
+      position: auto;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #ffcc66;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #ffcc66;
+    color: #10172f;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+.motivation {
+    max-width: 750px;
+    margin: 20px auto 70px;
+    padding: 40px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.motivation h2 {
+    color: #ffcc66;
+    margin-bottom: 25px;
+}
+
+#quote {
+    font-size: 24px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+section {
+    padding: 50px 8%;
+    text-align: center;
+    background-color:grey;
+}
+
+section h2 {
+    color: #ffcc66;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 30px 20px;
+    background:blue;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background:white;
+}
+
+.card h3 {
+    color: #ffcc66;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #d1d5db;
+    line-height: 1.6;
+}
+
+.footer {
+            background-color: navy;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+</style>
+</head>
+
+<body>
+
+ <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    
+    <nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\lessons from failure.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Rise. Believe. <span>Achieve.</span></h1>
+    <p>Start every day with a powerful mindset and a positive attitude.</p>
+    <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML" class="btn">Get Inspired Today</a>
+</div>
+
+<div class="motivation" id="quotes">
+    <h2>✨ Your Daily Motivation</h2>
+
+    <p id="quote">
+        "Your future is created by what you do today,
+        not tomorrow."
+    </p>
+
+    <button class="btn" onclick="newQuote()">
+        New Motivation ✨
+    </button>
+</div>
+
+<section id="about">
+    <h2>Build Your Best Self</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💪 Stay Strong</h3>
+            <p>Challenges make you stronger. Never give up on your dreams.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎯 Stay Focused</h3>
+            <p>Keep your eyes on your goals and take one step every day.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌟 Believe in Yourself</h3>
+            <p>You are capable of achieving more than you imagine.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔥 Never Stop</h3>
+            <p>Success comes to those who keep moving forward.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+<script>
+const quotes = [
+    "Your future is created by what you do today, not tomorrow.",
+    "Dream big, work hard, stay humble.",
+    "Small progress every day leads to big results.",
+    "Don't wait for opportunity. Create it.",
+    "Believe in yourself, even when nobody else does.",
+    "Your only limit is your mindset.",
+    "Every sunrise is another chance to change your life.",
+    "Discipline today creates freedom tomorrow.",
+    "Failure is not the opposite of success; it is part of success.",
+    "Be stronger than your excuses.",
+    "Great things never come from comfort zones.",
+    "Keep going. Your breakthrough may be closer than you think."
+];
+
+function newQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+    document.getElementById("quote").textContent =
+        '"' + quotes[random] + '"';
+}
+</script>
+
+</body>
+</html>

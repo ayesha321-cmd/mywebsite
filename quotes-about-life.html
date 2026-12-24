@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI DAILY RISE | Quotes About Life</title>
+
+<style>
+
+           * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 38px);
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 50%;
+            vertical-align: middle;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }
+
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+
+       .hero {
+    text-align: center;
+    padding: 65px 20px 35px;
+            }
+     .hero h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+          }
+
+     .hero p {
+    color: #c4d2df;
+    font-size: 17px;
+             }
+
+    .quote-box {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 40px 25px;
+    background: #ffffff12;
+    border: 1px solid #00e5ff55;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0005;
+                 }
+
+      .quote-icon {
+    font-size: 55px;
+    color: #00e5ff;
+              }
+
+      #quote {
+    font-size: 25px;
+    line-height: 1.6;
+    margin: 20px 0;
+           }
+
+     #author {
+    color: #00e5ff;
+    font-size: 17px;
+    margin-bottom: 25px;
+         }
+
+    button {
+    background: #00cfe8;
+    color: #071522;
+    border: none;
+    padding: 13px 25px;
+    margin: 7px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+                 }
+
+       button:hover {
+    background: white;
+    transform: translateY(-3px);
+               }
+
+       .section-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 55px 0 25px;
+    color: #00e5ff;
+       }
+
+    .quotes-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+        }
+
+    .card {
+    background: #ffffff12;
+    border: 1px solid #ffffff20;
+    border-radius: 14px;
+    padding: 25px;
+    transition: 0.3s;
+          }
+
+      .card:hover {
+    transform: translateY(-7px);
+    border-color: gold;
+        }
+
+      .card h3 {
+    color:gold;
+    margin-bottom: 15px;
+          }
+
+       .card p {
+    color: #d4e0ed;
+    line-height: 1.6;
+           }
+
+.footer {
+            background-color: navy;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+</style>
+</head>
+
+<body>
+
+    <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    
+    <nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\lessons from failure.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+</header>
+
+<section class="hero">
+    <h2>Inspirational Quotes About Life</h2>
+    <p>Start every day with inspiration, motivation and positivity.</p>
+</section>
+
+<div class="quote-box">
+    <div class="quote-icon">❝</div>
+    <p id="quote">
+        Life is not about waiting for the storm to pass,
+        it's about learning to dance in the rain.
+    </p>
+    <h3 id="author">— Life Wisdom</h3>
+
+    <button onclick="newQuote()">New Quote ✨</button>
+    <button onclick="copyQuote()">Copy Quote 📋</button>
+</div>
+
+<h2 class="section-title">Daily Life Wisdom</h2>
+
+<section class="quotes-grid">
+
+    <div class="card">
+        <h3>🌱 Never Give Up</h3>
+        <p>Every difficult journey begins with one small step. Keep moving forward.</p>
+    </div>
+
+    <div class="card">
+        <h3>💫 Believe in Yourself</h3>
+        <p>Your potential is greater than your fears. Believe in what you can become.</p>
+    </div>
+
+    <div class="card">
+        <h3>❤️ Choose Happiness</h3>
+        <p>Happiness is not having everything. It is appreciating everything you have.</p>
+    </div>
+
+    <div class="card">
+        <h3>🔥 Work Hard</h3>
+        <p>Dreams become reality when dedication meets consistent action.</p>
+    </div>
+
+    <div class="card">
+        <h3>🌍 Enjoy Life</h3>
+        <p>Life is short. Make memories, spread kindness and enjoy every moment.</p>
+    </div>
+
+    <div class="card">
+        <h3>🧠 Stay Positive</h3>
+        <p>A positive mind creates opportunities even in challenging situations.</p>
+    </div>
+
+</section>
+
+<footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+<script>
+const quotes = [
+    {
+        text: "Life is 10% what happens to us and 90% how we react to it.",
+        author: "Life Wisdom"
+    },
+    {
+        text: "Believe you can and you're halfway there.",
+        author: "Theodore Roosevelt"
+    },
+    {
+        text: "The secret of getting ahead is getting started.",
+        author: "Mark Twain"
+    },
+    {
+        text: "Your future is created by what you do today, not tomorrow.",
+        author: "Life Motivation"
+    },
+    {
+        text: "Don't count the days, make the days count.",
+        author: "Muhammad Ali"
+    },
+    {
+        text: "Every sunrise is another chance to change your life.",
+        author: "Daily Inspiration"
+    },
+    {
+        text: "Small progress is still progress. Never stop growing.",
+        author: "Life Wisdom"
+    },
+    {
+        text: "Be stronger than your excuses and bigger than your fears.",
+        author: "Daily Motivation"
+    },
+    {
+        text: "Happiness depends upon ourselves.",
+        author: "Aristotle"
+    },
+    {
+        text: "Great things never come from comfort zones.",
+        author: "Life Motivation"
+    }
+];
+
+function newQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+
+    document.getElementById("quote").innerText =
+        quotes[random].text;
+
+    document.getElementById("author").innerText =
+        "— " + quotes[random].author;
+}
+
+function copyQuote() {
+    const quote = document.getElementById("quote").innerText;
+    const author = document.getElementById("author").innerText;
+
+    navigator.clipboard.writeText(quote + "\n" + author)
+        .then(() => alert("Quote copied successfully!"))
+        .catch(() => alert("Unable to copy quote."));
+}
+
+</script>
+
+</body>
+</html>

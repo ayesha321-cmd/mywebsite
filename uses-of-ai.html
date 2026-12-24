@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI DAILY RISE | AI in Daily Life</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }       
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+
+        .hero {
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+    background-image: url("D:/Ayesha Zahid/AI AUTOMATION.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    min-height: 400px;
+}
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .hero button {
+            margin-top: 25px;
+            padding: 12px 25px;
+            background:gold;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 55px 8%;
+             
+        }
+
+        .section-title {
+            text-align: center;
+            color:gold;
+            margin-bottom: 30px;
+            font-size: 30px;
+           
+        }
+
+        .about {
+            text-align: center;
+            max-width: 850px;
+            margin: auto;
+            
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #00000012;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card h3 {
+            color: gold;
+            margin-bottom: 12px;
+        }
+        .card p{color: blue;}
+        .emoji {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        .importance {
+            background: grey;
+            text-align: center;
+        }
+
+        .importance p {
+            max-width: 800px;
+            margin: auto;
+            color:blue;
+        }
+
+        .examples {
+            background: white;
+        }
+
+         footer {
+            background-color: navy;
+            margin-top: 40px;
+            padding: 35px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+    
+    <section class="hero" id="home">
+        <h2>Artificial Intelligence in Daily Life</h2>
+
+        <p>
+            Discover how Artificial Intelligence makes our
+            everyday life smarter, easier, faster and better.
+        </p>
+
+        <button onclick="showMessage()">
+            Explore AI
+        </button>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">What is Artificial Intelligence?</h2>
+
+        <div class="about">
+            <p>
+                Artificial Intelligence (AI) is a technology that
+                allows computers and machines to perform tasks
+                that normally require human intelligence.
+
+                AI can learn from information, recognize images,
+                understand language and help people solve problems.
+            </p>
+        </div>
+    </section>
+
+    
+    <section id="uses">
+        <h2 class="section-title">Basic Uses of AI in Daily Life</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">📱</div>
+                <h3>1. Smartphones</h3>
+                <p>
+                    AI helps with face recognition, voice assistants,
+                    camera features and smart typing.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎓</div>
+                <h3>2. Education</h3>
+                <p>
+                    AI helps students learn new topics, translate
+                    languages and understand difficult subjects.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🏥</div>
+                <h3>3. Healthcare</h3>
+                <p>
+                    AI helps doctors analyze medical images,
+                    organize information and support diagnosis.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🚗</div>
+                <h3>4. Transportation</h3>
+                <p>
+                    AI helps navigation apps find routes,
+                    estimate traffic and suggest faster journeys.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🛒</div>
+                <h3>5. Online Shopping</h3>
+                <p>
+                    AI recommends products based on customer
+                    interests and previous shopping activities.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🏠</div>
+                <h3>6. Smart Homes</h3>
+                <p>
+                    AI helps control smart lights, security systems,
+                    thermostats and home assistants.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🎬</div>
+                <h3>7. Entertainment</h3>
+                <p>
+                    AI recommends movies, music and videos
+                    according to our interests.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💬</div>
+                <h3>8. Communication</h3>
+                <p>
+                    AI supports chatbots, email suggestions,
+                    language translation and voice recognition.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="importance" id="importance">
+        <h2 class="section-title">Why is AI Important?</h2>
+
+        <p>
+            Artificial Intelligence is becoming an important
+            part of modern life. It saves time, reduces repetitive
+            work, improves productivity and helps people make
+            better decisions. AI is changing the way we learn,
+            communicate, work and live.
+        </p>
+    </section>
+
+    
+    <section class="examples">
+        <h2 class="section-title">Popular Examples of AI</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>ChatGPT</h3>
+                <p>Helps answer questions, write and learn.</p>
+            </div>
+
+            <div class="card">
+                <h3>Google Maps</h3>
+                <p>Helps find routes and understand traffic.</p>
+            </div>
+
+            <div class="card">
+                <h3>Siri</h3>
+                <p>Helps users through voice commands.</p>
+            </div>
+
+            <div class="card">
+                <h3>YouTube</h3>
+                <p>Recommends videos based on interests.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI DAILY RISE. All rights reserved.</p>
+        </div>
+
+    <script>
+        function showMessage() {
+            alert("Welcome to AI DAILY RISE! Let's explore Artificial Intelligence.");
+        }
+    </script>
+
+</body>
+</html>

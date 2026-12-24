@@ -1,0 +1,494 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Rise | Self Love</title>
+
+<style>
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 38px);
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 50%;
+            vertical-align: middle;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }
+
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+.hero {
+    text-align: center;
+    padding: 90px 20px 45px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    color: #e0bd70;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #e5e9f0;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.quote-card {
+    max-width: 750px;
+    margin: 35px auto;
+    padding: 55px 35px;
+    background: #ffffff;
+    color: #071629;
+    border: 2px solid #d8b568;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0005;
+}
+
+.quote-card .label {
+    color: #b38b3f;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+.quote-card h2 {
+    font-size: 29px;
+    line-height: 1.6;
+    margin: 25px 0;
+    font-style: italic;
+}
+
+.quote-card p {
+    color: #9b793a;
+    font-size: 14px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    background: #d8b568;
+    color: #071629;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #071629;
+    color: white;
+    outline: 1px solid #d8b568;
+}
+
+.section {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.section h2 {
+    color: #d8b568;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.section p {
+    color: #d9dfeb;
+    line-height: 1.8;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin: 40px auto;
+    max-width: 1000px;
+}
+
+.feature {
+    background: #102641;
+    border: 1px solid #b99750;
+    padding: 30px;
+    border-radius: 15px;
+    width: 270px;
+}
+
+.feature h3 {
+    color: #e0bd70;
+    margin-bottom: 15px;
+}
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: #151d35;
+    color: #aaa;
+                  }
+
+          .footer {
+            background-color: navy;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+</style>
+</head>
+
+<body>
+
+<header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    
+    <nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\lessons from failure.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+</header>
+
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>Self love </h1>
+        <p>
+            Self-love is one of the most important things in life.<br>
+         It means accepting yourself for who you are,<br>
+       appreciating your strengths, and embracing your weaknesses.<br> 
+        It is about treating yourself with kindness, respecting your feelings,<br>
+       and believing in your abilities. Self-love teaches us that we do not need<br>
+        to be perfect to be worthy of happiness and respect.<br>
+     It also reminds us to take care of our mental, emotional, and physical health.<br>
+      Sometimes life becomes difficult, and we make mistakes, but we should never <br>
+      stop believing in ourselves. Remember, loving yourself is not selfish; it is the<br>
+       first step towards a happy, peaceful, and confident life. ❤️
+
+
+
+        </p>
+        <a href="D:\Ayesha Zahid\lessons from failure.html" class="btn">Discover the Lessons</a>
+    </div>
+</header>
+
+
+<section id="quotes">
+    <div class="quote-card">
+        <div class="label">✦ YOUR DAILY REMINDER ✦</div>
+
+        <h2 id="quote">
+            "You are becoming the person
+            you once needed. Be proud of yourself."
+        </h2>
+
+        <p id="author">— Daily Rise</p>
+
+        <div class="buttons">
+            <button onclick="newQuote()">New Quote ✨</button>
+            <button onclick="copyQuote()">Copy Quote 📋</button>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2>Your Journey Begins With You</h2>
+    <p>
+        Self-love is not selfish. It is the foundation
+        of a beautiful life. Give yourself grace,
+        celebrate your growth, and never forget your worth.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <h3>♡ Love Yourself</h3>
+            <p>Accept yourself, embrace your flaws,
+            and recognize your beauty.</p>
+        </div>
+
+        <div class="feature">
+            <h3>✦ Believe in Yourself</h3>
+            <p>Your dreams are valid.
+            Trust your journey and your strength.</p>
+        </div>
+
+        <div class="feature">
+            <h3>☀ Grow Every Day</h3>
+            <p>Every small step forward
+            is a beautiful achievement.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+<script>
+
+const quotes = [
+    "You are becoming the person you once needed. Be proud of yourself.",
+    "Never forget that you are worthy of the love you freely give others.",
+    "Your worth is not measured by someone else's ability to see it.",
+    "Fall in love with taking care of yourself, mind, body, and soul.",
+    "You are enough, even on the days you feel like you are not.",
+    "Be your own sunshine, even on the darkest days.",
+    "The most beautiful relationship you will ever have is with yourself.",
+    "Give yourself the same kindness you give to everyone else.",
+    "You don't need permission to become the best version of yourself.",
+    "Your growth is beautiful. Keep choosing yourself."
+];
+
+function newQuote() {
+    const random = Math.floor(Math.random() * quotes.length);
+    document.getElementById("quote").textContent =
+        '"' + quotes[random] + '"';
+    document.getElementById("author").textContent =
+        "— Daily Rise";
+}
+
+function copyQuote() {
+    const quote = document.getElementById("quote").textContent;
+
+    navigator.clipboard.writeText(quote)
+        .then(() => alert("Your quote has been copied! ♡"))
+        .catch(() => alert("Unable to copy. Please select the quote."));
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI DAILY RISE | Never Give Up</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 20px;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 38px);
+        }
+
+        h2 {
+            font-size: 25px;
+        }
+
+        p {
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        /* HEADER */
+
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 85px;
+            height: 85px;
+            object-fit: cover;
+            border-radius: 50%;
+            vertical-align: middle;
+            margin-right: 10px;
+            display: inline-block;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            background-color: white;
+            color: navy;
+        }
+
+        /* DROPDOWN */
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 200px;
+            background-color: white;
+            border: 2px solid gold;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-align: left;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px 15px;
+            color: navy;
+            white-space: nowrap;
+        }
+
+        .dropdown-content a:hover,
+        .dropdown-content a:focus {
+            background-color: navy;
+            color: gold;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        /* HERO SECTION */
+
+        .hero {
+            min-height: 75vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 30px 20px;
+            background: radial-gradient(circle, #172d50, #080d1a 70%);
+        }
+
+        .hero h2 {
+            font-size: clamp(38px, 7vw, 65px);
+            color: aqua;
+            margin-bottom: 20px;
+            text-shadow: 0 0 15px aqua;
+        }
+
+        .hero h3 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            line-height: 1.8;
+            color: #ccc;
+            font-size: 17px;
+        }
+
+        /* BUTTON */
+
+        .btn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            background: #00e5ff;
+            color: #080d1a;
+            border: none;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: white;
+            transform: scale(1.08);
+        }
+
+        /* CARDS */
+
+        .section {
+            padding: 60px 20px;
+        }
+
+        .section h2 {
+            color: #00e5ff;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: #14213a;
+            border: 1px solid #00e5ff;
+            border-radius: 15px;
+            padding: 30px;
+            width: 280px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 20px #00e5ff55;
+        }
+
+        .card h3 {
+            color: #00e5ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #ccc;
+            line-height: 1.7;
+        }
+
+        /* DAILY QUOTE */
+
+        .quote {
+            background: #101a30;
+            padding: 50px 20px;
+        }
+
+        .quote h2 {
+            color: #00e5ff;
+            margin-bottom: 20px;
+        }
+
+        #dailyQuote {
+            font-size: 22px;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background-color: #071344;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+    </style>
+
+</head>
+
+<body>
+ <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\lessons from failure.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+    
+    <section class="hero">
+
+        <h2>NEVER GIVE UP</h2>
+
+        <h3>Your Future Starts Today!</h3>
+
+        <p>
+            Every morning is a new opportunity.
+            Every failure is a lesson.
+            Every challenge makes you stronger.
+            Believe in yourself, keep learning with AI,
+            and never stop chasing your dreams.
+        </p>
+
+        <button
+            class="btn"
+            onclick="showMotivation()"
+        >
+            GET MOTIVATED 🚀
+        </button>
+
+    </section>
+
+    <section class="section">
+
+        <h2>RISE EVERY DAY</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>🔥 NEVER QUIT</h3>
+
+                <p>
+                    Don't stop when life gets difficult.
+                    Keep fighting for your dreams.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>🤖 LEARN WITH AI</h3>
+
+                <p>
+                    Use artificial intelligence to learn,
+                    create, innovate and grow every day.
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>💪 BELIEVE IN YOU</h3>
+
+                <p>
+                    Your mindset determines your direction.
+                    Believe that you can achieve greatness.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="quote">
+
+        <h2>DAILY MOTIVATION</h2>
+
+        <p id="dailyQuote">
+            "Success begins when you refuse to give up."
+        </p>
+
+    </section>
+
+    <footer id="contact">
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI Daily Rise. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

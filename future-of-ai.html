@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Daily Rise | Future of AI</title>
+
+<style>
+    * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }       
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background: navy;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00e5ff;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #b8c5dc;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #00cde8;
+    color: #06101d;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.section-title span {
+    color: #00e5ff;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #121d33;
+    padding: 30px;
+    border: 1px solid #263b5c;
+    border-radius: 15px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #00e5ff;
+}
+
+.card .icon {
+    font-size: 40px;
+    margin-bottom: 18px;
+}
+
+.card h3 {
+    color: #00e5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b8c5dc;
+    line-height: 1.7;
+}
+
+.about {
+    background: #10182b;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #b8c5dc;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.future {
+    text-align: center;
+}
+
+.future h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.future p {
+    max-width: 750px;
+    margin: auto;
+    color: #b8c5dc;
+    line-height: 1.8;
+}
+
+.newsletter {
+    background: #10182b;
+    text-align: center;
+}
+
+.newsletter input {
+    padding: 15px;
+    width: min(300px, 65%);
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+.newsletter button {
+    padding: 15px 22px;
+    background: #00e5ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+footer {
+            background-color: navy;
+            margin-top: 40px;
+            padding: 35px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+</style>
+</head>
+
+<body>
+
+ <header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+
+
+<section class="hero" id="home">
+    <h1>Discover the Future of AI</h1>
+    <p>
+        Welcome to AI Daily Rise – your destination for discovering
+        artificial intelligence, futuristic technologies, AI innovations,
+        and the digital revolution shaping tomorrow.
+    </p>
+    <a href="D:\Ayesha Zahid\future of AI.html" class="btn">Explore AI World</a>
+</section>
+
+
+<section id="trends">
+    <h2 class="section-title">Latest AI Trends</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>
+                Discover how AI is transforming industries,
+                businesses, education, and everyday life.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Machine Learning</h3>
+            <p>
+                Explore intelligent systems that learn from data
+                and improve their performance over time.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🚀</div>
+            <h3>AI Automation</h3>
+            <p>
+                Learn how automation is changing workplaces,
+                increasing productivity, and creating opportunities.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌐</div>
+            <h3>Future Technology</h3>
+            <p>
+                Explore robotics, smart cities, intelligent devices,
+                and emerging digital technologies.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About AI Daily Rise</h2>
+
+    <p>
+        AI Daily Rise is a platform dedicated to exploring the
+        rapidly growing world of artificial intelligence.
+        Our mission is to make AI knowledge accessible to everyone.
+        We share information about AI tools, new discoveries,
+        technology trends, digital transformation, and the future
+        of intelligent machines.
+    </p>
+</section>
+
+<section class="future" id="future">
+    <h2>The Future Is <span style="color:#00e5ff">Intelligent</span></h2>
+
+    <p>
+        Artificial intelligence is opening new possibilities
+        for humanity. From healthcare and education to robotics
+        and space exploration, AI has the potential to reshape
+        how we live, learn, work, and communicate.
+        The future is being built today.
+    </p>
+
+    <a href="D:\Ayesha Zahid\final index page.html" class="btn">Back to Top</a>
+</section>
+
+
+<section class="newsletter">
+    <h2 class="section-title">Stay Updated with AI</h2>
+
+    <p style="color:#b8c5dc; margin-bottom:25px;">
+        Join the AI revolution and stay connected with future technology.
+    </p>
+
+    <form id="subscribeForm">
+        <input type="email" id="email"
+        placeholder="Enter your email" required>
+
+        <button type="submit">Subscribe</button>
+    </form>
+
+    <p id="message" style="margin-top:15px;color:#00e5ff;"></p>
+</section>
+
+<footer id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI DAILY RISE. All rights reserved.</p>
+        </div>
+<script>
+document.getElementById("subscribeForm")
+.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const email = document.getElementById("email").value;
+
+    document.getElementById("message").textContent =
+        "Thank you for your interest! " +
+        "Email: " + email;
+
+    this.reset();
+});
+</script>
+
+</body>
+</html>

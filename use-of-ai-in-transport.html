@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI in Transportation</title>
+
+    <style>
+       * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: navy;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        
+        .site-header {
+            padding: 25px 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+        }
+
+        
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color:gold;
+        }       
+           .dropdown {
+           position: relative;
+           display: inline-block;
+                }
+
+         .dropdown-content {
+             display: none;
+           position: absolute;
+              top: 100%;
+              left: 0;
+           min-width: 200px;
+        background-color: white;
+        border: 2px solid gold;
+        border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        text-align: left;
+                          }
+
+           .dropdown-content a {
+            display: block;
+          padding: 10px 15px;
+           color: navy;
+      text-decoration: none;
+       white-space: nowrap;
+                       }
+
+        .dropdown-content a:hover {
+    background-color: navy;
+    color: gold;
+                    }
+
+           .dropdown:hover .dropdown-content {
+    display: block;
+           }   
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 25px;
+        }
+
+        .section {
+            background:white;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+        .section p{
+            color: blue;
+        }
+
+        h2 {
+            color: #087eaf;
+        }
+
+        .benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,
+            minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #e4f4fc;
+            padding: 18px;
+            border-radius: 8px;
+        }
+
+        
+ footer {
+            background-color: navy;
+            margin-top: 40px;
+            padding: 35px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+<header class="site-header" id="home">
+        <h1>
+            <img
+                src="C:\Users\MK\Downloads\logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+        
+        <p class="tagline">Better Thoughts. Brighter Days.</p>
+    </header>
+    
+<nav class="navbar" aria-label="Main navigation">
+    <ul class="nav-links">
+
+        <li><a href="D:\Ayesha Zahid\index page.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\life experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succees stories.html">Success Stories</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Lessons from Failure</a>
+                <a href="D:\Ayesha Zahid\personal growth.html">Personal Growth</a>
+                <a href="D:\Ayesha Zahid\real life experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="D:\Ayesha Zahid\succes quotes.html">Success Quotes</a>
+                <a href="D:\Ayesha Zahid\self love quotes.html">Self Love Quotes</a>
+                <a href="D:\Ayesha Zahid\possitive thinking.html">Positive Thinking</a>
+                <a href="D:\Ayesha Zahid\quotes about life .html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="D:\Ayesha Zahid\daily tips.html">DAILY TIPS</a></li>
+
+        <li><a href="D:\Ayesha Zahid\About us.html">ABOUT US</a></li>
+
+        <li><a href="D:\Ayesha Zahid\contact.html">CONTACT</a></li>
+
+    </ul>
+</nav>
+
+
+<div class="container">
+
+    <div class="section" id="about">
+        <h2>What is Artificial Intelligence?</h2>
+        <p>
+            Artificial Intelligence (AI) is a modern technology
+            that allows computers and machines to perform tasks
+            that normally require human intelligence. AI can
+            learn, solve problems, recognize patterns and make
+            decisions using data.
+        </p>
+    </div>
+
+    <div class="section" id="transport">
+        <h2>Use of AI in Transportation</h2>
+        <p>
+            AI is making transportation smarter, faster and safer.
+            It is used in different types of vehicles and transport
+            systems around the world.
+        </p>
+
+        <div class="benefits">
+            <div class="card">
+                <h3>🚗 Self-Driving Cars</h3>
+                <p>AI helps vehicles understand roads, detect
+                obstacles and assist drivers.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚦 Smart Traffic Lights</h3>
+                <p>AI analyzes traffic conditions and helps
+                control traffic signals.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚌 Public Transport</h3>
+                <p>AI helps improve bus and train schedules
+                and predict passenger demand.</p>
+            </div>
+
+            <div class="card">
+                <h3>✈️ Air Transportation</h3>
+                <p>AI supports flight planning, aircraft
+                maintenance and airport operations.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="growth">
+        <h2>The Daily Rise of AI</h2>
+        <p>
+            Artificial Intelligence is growing rapidly every day.
+            People use AI in smartphones, education, healthcare,
+            banking, shopping and transportation. Smart navigation
+            apps suggest faster routes, while AI-powered systems
+            help reduce traffic delays and improve road safety.
+        </p>
+        <p>
+            As technology develops, AI is becoming an important
+            part of modern life and businesses around the world.
+        </p>
+    </div>
+
+    <div class="section" id="future">
+        <h2>Future of AI in Transportation</h2>
+        <p>
+            In the future, AI may make transportation more
+            intelligent and environmentally friendly. Self-driving
+            vehicles, smart roads, electric transport and advanced
+            traffic management systems could improve travel.
+            However, safety, privacy and responsible use of AI
+            will remain important.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Conclusion</h2>
+        <p>
+            Artificial Intelligence is changing the transportation
+            industry and our daily lives. It offers opportunities
+            for safer roads, efficient journeys and smarter cities.
+            AI is not just the technology of tomorrow; it is
+            already helping shape our world today.
+        </p>
+    </div>
+
+</div>
+
+<footer id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+                <h2>AI DAILY RISE</h2>
+                <p>Better Mindset. Brighter Future.</p>
+            </div>
+
+            <div class="footer-column footer-links">
+                <h3>Quick Links</h3>
+                <a href="D:\Ayesha Zahid\final index page.html">Home</a>
+                <a href="D:\Ayesha Zahid\life experiance.html">Life Experiences</a>
+                <a href="D:\Ayesha Zahid\DAILY QUOTES.HTML">Daily Quotes</a>
+                <a href="D:\Ayesha Zahid\About us.html">About Us</a>
+                <a href="D:\Ayesha Zahid\contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column footer-social">
+                <h3>Stay Connected</h3>
+                <a href="https://www.facebook.com/">Facebook</a>
+                <a href="https://www.instagram.com/">Instagram</a>
+                <a href="https://www.youtube.com/">YouTube</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AI DAILY RISE. All rights reserved.</p>
+        </div>
+
+</body>
+</html>

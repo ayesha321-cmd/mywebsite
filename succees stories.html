@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Success Stories | AI Daily Rise</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: navy;
+            color: #222;
+        }
+        .site-header {
+            padding: 25px 15px;
+            background: navy;
+            color: white;
+            text-align: center;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+            vertical-align: middle;
+            border-radius: 50%;
+            margin-right: 12px;
+        }
+
+        .tagline {
+            color: gold;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+        .navbar {
+            background-color: navy;
+            border: 2px solid gold;
+            padding: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            background-color: white;
+            color: navy;
+        }
+
+        .dropdown {
+            position: relative;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 200px;
+            background-color: white;
+            border: 2px solid gold;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            z-index: 1000;
+            text-align: left;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px 15px;
+            color: navy;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .dropdown-content a:hover {
+            background-color: navy;
+            color: gold;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        .page-header {
+            text-align: center;
+            padding: 50px 20px;
+            background: navy;
+            color: white;
+        }
+
+        .page-header h1 {
+            font-size: 38px;
+            margin-bottom: 12px;
+            color: gold;
+        }
+
+        .page-header p {
+            font-size: 17px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: navy;
+        }
+
+        .section-title p {
+            color: #444;
+            margin-top: 10px;
+        }
+
+        .stories {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            flex: 1 1 280px;
+            max-width: 350px;
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 105px;
+            height: 105px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid gold;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 21px;
+            color: navy;
+            margin-bottom: 7px;
+        }
+
+        .card .role {
+            color: #b8860b;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #444;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        .badge {
+            display: inline-block;
+            background: navy;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        .cta {
+            background: navy;
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+            margin-top: 30px;
+        }
+
+        .cta h2 {
+            font-size: 30px;
+            margin-bottom: 15px;
+            color: gold;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: white;
+            color: navy;
+            padding: 13px 28px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .cta a:hover {
+            background: gold;
+            color: navy;
+        }
+
+        .footer {
+            background-color: #071344;
+            color: white;
+            margin-top: 20px;
+            padding: 35px 20px 20px;
+            border-top: 3px solid gold;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1100px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .footer-column {
+            flex: 1 1 200px;
+        }
+
+        .footer-column h2,
+        .footer-column h3 {
+            color: gold;
+            margin-bottom: 15px;
+        }
+
+        .footer-column p {
+            line-height: 1.7;
+        }
+
+        .footer-links a,
+        .footer-social a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin-bottom: 8px;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover,
+        .footer-social a:hover {
+            color: gold;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid gold;
+            margin-top: 25px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            font-size: 14px;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+    <header class="site-header" id="home">
+
+        <h1>
+             <img
+                src="logo2.jpg"
+                alt="AI Daily Rise logo"
+                class="logo"
+            >
+            WELCOME TO AI DAILY RISE
+        </h1>
+            WELCOME TO AI DAILY RISE
+        </h1>
+
+        <p class="tagline">
+            Better Thoughts. Brighter Days.
+        </p>
+
+    </header>
+
+    <nav class="navbar" aria-label="Main navigation">
+
+        
+        <li><a href="index.html">HOME</a></li>
+
+    
+        <li class="dropdown">
+            <a href="life-experiance.html">LIFE EXPERIENCES</a>
+
+            <div class="dropdown-content">
+                <a href="succees-stories.html">Success Stories</a>
+                <a href="life-experiance.html">Lessons from Failure</a>
+                <a href="personal-growth.html">Personal Growth</a>
+                <a href="real-life-experiance.html">Real Life Experiences</a>
+            </div>
+        </li>
+
+        
+        <li class="dropdown">
+            <a href="daily-quotes.html">DAILY QUOTES</a>
+
+            <div class="dropdown-content">
+                <a href="succes-quotes.html">Success Quotes</a>
+                <a href="self-love-quotes.html">Self Love Quotes</a>
+                <a href="possitive-thinking.html">Positive Thinking</a>
+                <a href="quotes-about-life.html">Quotes About Life</a>
+            </div>
+        </li>
+
+        <li><a href="daily-tips.html">DAILY TIPS</a></li>
+
+        <li><a href="about.html">ABOUT US</a></li>
+
+        <li><a href="contact.html">CONTACT</a></li>
+
+    </ul>
+
+    <header class="page-header">
+
+        <h1>Success Stories</h1>
+
+        <p>Real People, Real Success, Inspiring Journeys</p>
+
+    </header>
+
+    <main class="container">
+
+        <div class="section-title">
+
+            <h2>Our Success Stories</h2>
+
+            <p>
+                Meet the people who turned their dreams into reality.
+            </p>
+
+        </div>
+
+        <div class="stories">
+
+            <div class="card">
+
+                <img src="busines.jpg" alt="Ahmed Khan">
+                    <h3>Ahmed Khan</h3>
+                <div class="role">Web Developer</div>
+                <p>
+                    "This platform helped me improve my skills
+                    and achieve my dream of becoming a professional
+                    web developer."
+                </p>
+                <span class="badge">Career Success</span>
+            </div>
+
+            <div class="card">
+
+                <img src="1084663891539434870.jpg" alt="Sara Ali">
+                <h3>Sara Ali</h3>
+
+                <div class="role">Graphic Designer</div>
+                <p>
+                    "I learned new creative skills and started
+                    my own freelancing journey. It completely
+                    changed my career."
+                </p>
+                <span class="badge">Freelancing Success</span>
+            </div>
+            <div class="card">
+
+                <img src="971651688384889593.jpg" alt="Usman Malik">
+                <h3>Usman Malik</h3>
+                <div class="role">Digital Marketer</div>
+                <p>
+                    "With dedication and proper guidance,
+                    I developed my digital marketing skills
+                    and achieved my goals."
+                </p>
+                <span class="badge">Professional Growth</span>
+
+            </div>
+            </div>
+    </main>
+
+    <section class="cta">
+
+        <h2>Your Success Story Starts Here!</h2>
+
+        <p>
+            Take the first step towards achieving your dreams.
+        </p>
+
+        <a href="contact.html">Get Started</a>
+
+    </section>
+
+
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+
+                <h2>AI DAILY RISE</h2>
+
+                <p>
+                    Better Mindset. Brighter Future.
+                </p>
+
+            </div>
+
+            <div class="footer-column footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+
+                <a href="life-experiences.html">
+                    Life Experiences
+                </a>
+
+                <a href="daily-quotes.html">
+                    Daily Quotes
+                </a>
+
+                <a href="about.html">About Us</a>
+
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <div class="footer-column footer-social">
+
+                <h3>Stay Connected</h3>
+
+                <a href="https://www.facebook.com/">
+                    Facebook
+                </a>
+
+                <a href="https://www.instagram.com/">
+                    Instagram
+                </a>
+
+                <a href="https://www.youtube.com/">
+                    YouTube
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 AI DAILY RISE. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
